@@ -1,7 +1,4 @@
 body {
-    position: absolute;
-    left: 0;
-    top: -1em; /* i'm not proud of this */
     margin: 0;
     padding: 0;
 }
